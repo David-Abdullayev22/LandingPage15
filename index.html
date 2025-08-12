@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <title>Frontend Mentor | NFT preview card component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+
+    body{
+      background-color: hsl(217, 54%, 11%);
+      font-family: 'Outfit', sans-serif;
+    }
+
+    .wrapper{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container{
+      display: flex;
+      flex-direction: column;
+      width: 300px;
+      height: 560px;
+      background-color: hsl(216, 50%, 16%);
+      border: 30px;
+      padding: 40px;
+    }
+    .container img{
+      width: 100%;
+      height: auto;
+      border-radius: 30px;
+    }
+
+    .info{
+      width: 100%;
+      display: flex;
+      align-items: normal;
+      flex-direction: column;
+    }
+
+    .cost{
+      width: 100%;
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+    }
+
+    .cost > div {
+      display: flex;
+      align-items: center; 
+      gap: 8px; 
+    }
+
+    .small-icon {
+      width: 20px !important; 
+      height: 20px !important; 
+      flex-shrink: 0; 
+      object-fit: contain;
+    }
+
+    hr {
+      border: none;
+      height: 1px;
+      background-color: hsl(215, 33%, 49%);
+      width: 100%;
+    }
+    .avatar{
+      width: 100%;
+      display: flex;
+      flex-direction: row;
+      gap: 5px;
+      padding: 10px;
+      align-items: center;
+    }
+    .avatar img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%; 
+      border: 1px solid white; 
+      object-fit: cover;
+    }
+
+    .title-text{
+      color: white;
+      margin-bottom: 0px;
+      transition: color 0.3s ease;
+    }
+    .title-text:hover{
+      color:hsl(178, 100%, 50%);
+    }
+    .about-text{
+      color:hsl(215, 33%, 49%);
+    }
+    .cost-text{
+      color:hsl(178, 100%, 50%);
+    }
+    .data-text{
+      color:hsl(215, 51%, 70%);
+    }
+    .avatar-text{
+      color:hsl(215, 33%, 49%);
+      padding-left: 10px;
+    }
+    .avatar-name{
+      color: white;
+      transition: color 0.3s ease;
+    }
+    .avatar-name:hover{
+      color:hsl(178, 100%, 50%);
+    }
+
+    .image-wrapper {
+      position: relative;
+      border-radius: 10px;
+      overflow: hidden; 
+    }
+
+    .image-wrapper img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background-color: rgba(0, 255, 255, 0.4); 
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      cursor: pointer;
+      border-radius: 10px;
+    }
+
+    .image-wrapper:hover .overlay {
+      opacity: 1;
+    }
+
+    .overlay img {
+      width: 40px;
+      height: 40px;
+      filter: drop-shadow(0 0 2px rgba(0,0,0,0.5));
+    }
+
+
+
+
+  </style>
+</head>
+<body>
+
+  <div class="wrapper">
+    <div class="container">
+      <div class="image-wrapper">
+        <img src="images/image-equilibrium.jpg" alt="Equilibrium">
+        <div class="overlay">
+          <img src="images/icon-view.svg" alt="View icon">
+        </div>
+      </div>
+      <div class="info">
+        <h2 class="title-text">Equilibrium #3429</h2>
+        <p class="about-text">Our Equilibrium collection promotes balance and calm.</p>
+      </div>
+      <div class="cost">
+        <div>
+          <img class="small-icon" src="images/icon-ethereum.svg">
+          <p class="cost-text">0.041 ETH</p>
+        </div>
+        <div>
+          <img class="small-icon" src="images/icon-clock.svg">
+          <p class="data-text">3 days left</p>
+        </div>
+      </div>
+      <hr>
+      <div class="avatar">
+        <img src="images/image-avatar.png">
+        <p class="avatar-text">Creation of</p>
+        <p class="avatar-name">Jules Wyvern</p>
+      </div>
+
+    </div>
+  </div>
+
+
+
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">David Abdullayev</a>.
+  </div>
+</body>
+</html>
